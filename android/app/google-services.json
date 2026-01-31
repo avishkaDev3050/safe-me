@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "9189077499",
+    "project_id": "my-dairy-bd71d",
+    "storage_bucket": "my-dairy-bd71d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:9189077499:android:428b9ce8862705bf295b5e",
+        "android_client_info": {
+          "package_name": "com.example.my_dairy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAl7ORpUdBKBY5Vl0EJ8pvkJfQapynSYok"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
